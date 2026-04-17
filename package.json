@@ -1,0 +1,27 @@
+{
+  "name": "exclusif",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "provider-app": "yarn workspace exclusif-provider-app start",
+    "provider-app:ios": "yarn workspace exclusif-provider-app ios",
+    "provider-app:android": "yarn workspace exclusif-provider-app android",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/**/node_modules"
+  },
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/shared/*",
+      "packages/exclusif-provider-packages/*",
+      "packages/exclusif-client-packages/*"
+    ],
+    "nohoist": [
+      "**/react-native",
+      "**/react-native/**",
+      "**/expo",
+      "**/expo/**",
+      "**/react-native-*",
+      "**/@react-native/**"
+    ]
+  }
+}

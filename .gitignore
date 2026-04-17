@@ -1,0 +1,22 @@
+node_modules/
+.expo/
+dist/
+*.log
+.DS_Store
+ios/Pods/
+*.tsbuildinfo
+
+# Android related
+**/android/**/gradle-wrapper.jar
+.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+*.env
+**/failures/
+**/goldens/
+android/build/
+android/.gradle/
