@@ -1,4 +1,4 @@
-package com.exclusifprovider
+package com.exclusifprovider.dev
 
 import android.app.Application
 import android.content.res.Configuration

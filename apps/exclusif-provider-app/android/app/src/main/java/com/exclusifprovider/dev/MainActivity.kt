@@ -1,4 +1,4 @@
-package com.exclusifprovider
+package com.exclusifprovider.dev
 
 import android.os.Build
 import android.os.Bundle

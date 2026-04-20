@@ -24,7 +24,8 @@
         <action android:name="android.intent.action.VIEW"/>
         <category android:name="android.intent.category.DEFAULT"/>
         <category android:name="android.intent.category.BROWSABLE"/>
-        <data android:scheme="exclusif-provider-app"/>
+        <data android:scheme="exclusif-provider-app-dev"/>
+        <data android:scheme="exp+exclusif-provider-app"/>
       </intent-filter>
     </activity>
   </application>

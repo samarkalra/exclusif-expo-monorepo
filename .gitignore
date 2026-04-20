@@ -16,7 +16,19 @@ ios/Pods/
 **/android/**/GeneratedPluginRegistrant.java
 **/android/key.properties
 *.env
+
+# Flavor-specific env files (contain secrets — commit .env.example instead)
+.env.dev
+.env.qa
+.env.stage
+.env.prod
 **/failures/
 **/goldens/
 android/build/
 android/.gradle/
+
+# iOS build output
+ios/build/
+
+# Backup files
+*.bak

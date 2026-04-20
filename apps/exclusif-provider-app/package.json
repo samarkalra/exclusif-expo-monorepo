@@ -6,10 +6,42 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+
+    "start:dev": "APP_ENV=dev expo start",
+    "start:qa": "APP_ENV=qa expo start",
+    "start:stage": "APP_ENV=stage expo start",
+    "start:prod": "APP_ENV=prod expo start",
+
+    "prebuild:dev": "APP_ENV=dev expo prebuild --clean",
+    "prebuild:qa": "APP_ENV=qa expo prebuild --clean",
+    "prebuild:stage": "APP_ENV=stage expo prebuild --clean",
+    "prebuild:prod": "APP_ENV=prod expo prebuild --clean",
+
+    "android:dev": "APP_ENV=dev expo run:android",
+    "android:qa": "APP_ENV=qa expo run:android",
+    "android:stage": "APP_ENV=stage expo run:android",
+    "android:prod": "APP_ENV=prod expo run:android",
+
+    "ios:dev": "APP_ENV=dev expo run:ios",
+    "ios:qa": "APP_ENV=qa expo run:ios",
+    "ios:stage": "APP_ENV=stage expo run:ios",
+    "ios:prod": "APP_ENV=prod expo run:ios",
+
+    "build:android:dev": "bash scripts/build.sh dev android debug",
+    "build:android:qa": "bash scripts/build.sh qa android release",
+    "build:android:stage": "bash scripts/build.sh stage android release",
+    "build:android:prod": "bash scripts/build.sh prod android bundle",
+
+    "build:ios:dev": "bash scripts/build.sh dev ios",
+    "build:ios:qa": "bash scripts/build.sh qa ios",
+    "build:ios:stage": "bash scripts/build.sh stage ios",
+    "build:ios:prod": "bash scripts/build.sh prod ios"
   },
   "dependencies": {
+    "dotenv": "^16.0.0",
     "expo": "~54.0.33",
+    "expo-constants": "~17.0.8",
     "expo-dev-client": "~6.0.20",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
